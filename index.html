@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Alcroft">
+<meta name="theme-color" content="#0E1524">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Home · Alcroft Sourcing Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#00679A}a:hover{color:#004E75}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.cap{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.card{background:#FFFFFF;border-radius:24px;padding:20px;box-shadow:0 1px 2px rgba(14,21,36,.04),0 8px 24px rgba(14,21,36,.06)}
+.tabs{display:flex;justify-content:space-around;align-items:flex-start;min-height:64px;padding-top:8px;box-sizing:border-box;background:rgba(255,255,255,.92);border-top:1px solid #E7E2D9}
+.tab{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:60px;min-height:48px;font-size:11px;font-weight:500;color:#6B7384;text-decoration:none}
+.tab.on{color:#0E1524}
+.tab svg{width:24px;height:24px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #EFEBE4;text-decoration:none;color:#0E1524}
+.ico{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ico svg{width:20px;height:20px}
+.bar{height:6px;border-radius:3px}
+</style>
+<style>
+html,body{height:100%;background:#0B1220}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.app{position:relative;width:100%;max-width:430px;height:100vh;height:100dvh;margin:0 auto;box-shadow:0 0 60px rgba(0,0,0,.4)}
+.tabs{height:auto!important;padding-bottom:calc(8px + env(safe-area-inset-bottom))!important}
+.hdr{padding-top:calc(env(safe-area-inset-top) + 18px)!important}
+@media (min-width:600px){.app{height:min(100dvh,900px);margin-top:max(0px,calc((100dvh - 900px)/2));border-radius:40px;overflow:hidden}}
+</style>
+</head>
+<body>
+<template id="tpl">
+<div class="app" style="display:flex;flex-direction:column;background:#F7F4EF;font-family:'DM Sans',system-ui,sans-serif;color:#0E1524;overflow:hidden">
+<div class="scroll">
+<header class="hdr" style="background:#0E1524;color:#F7F4EF;padding:58px 20px 28px;border-radius:0 0 32px 32px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:10px">
+<svg width="38" height="38" viewBox="0 0 86 86" fill="none" aria-hidden="true"><path fill="#008DD0" d="M 51.5,44.5 L 66.5,59.5 L 71.5,54.5 L 74.5,57.5 L 69.5,62.5 L 70.8,63.8 L 74.3,60.3 L 77.0,63.0 L 73.5,67.5 L 67.5,73.5 L 44.5,51.5 Z"></path><circle cx="30" cy="30" r="26" fill="#0E1524"></circle><path fill-rule="evenodd" fill="#F7F4EF" d="M 20,43 L 20,30 L 17,30 L 30,15 L 34,20 L 34,18 L 37,18 L 37,23 L 43,30 L 40,30 L 40,43 Z M 26,35 L 34,35 L 34,43 L 26,43 Z"></path><circle cx="30" cy="30" r="26" fill="none" stroke="#F7F4EF" stroke-width="3.6"></circle></svg>
+<div style="display:flex;flex-direction:column;line-height:1">
+<span class="serif" style="font-size:19px;letter-spacing:3px">ALCROFT</span>
+<span style="font-size:9px;letter-spacing:7px;color:#4FB8EA;margin-top:4px">&amp; CO.</span>
+</div>
+</div>
+<div style="display:flex;gap:8px">
+<button type="button" aria-label="Notifications, 3 new" style="position:relative;width:44px;height:44px;border-radius:14px;border:1px solid rgba(247,244,239,.14);background:rgba(247,244,239,.06);color:#F7F4EF;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg><span style="position:absolute;top:9px;right:10px;width:8px;height:8px;border-radius:50%;background:#FF7A50;box-shadow:0 0 0 2px #0E1524"></span></button>
+<a href="campaigns.html" aria-label="Campaigns and settings" style="width:44px;height:44px;border-radius:14px;background:#008DD0;color:#FFFFFF;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center;text-decoration:none">AA</a>
+</div>
+</div>
+<div role="tablist" aria-label="Campaign" style="display:flex;padding:4px;border-radius:14px;background:rgba(247,244,239,.08)">
+<button type="button" role="tab" aria-selected="{{careSel}}" onClick="{{pickCare}}" style="{{careStyle}}">Care · Cambridge</button>
+<button type="button" role="tab" aria-selected="{{bmvSel}}" onClick="{{pickBmv}}" style="{{bmvStyle}}">BMV · Beds <span style="font-size:10px;opacity:.7">draft</span></button>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+<div>
+<p class="cap" style="color:#8FC9E8">Leads scored · 26 Nov</p>
+<p class="serif" style="font-size:52px;line-height:1;margin:8px 0 6px;letter-spacing:-1px">8,326</p>
+<p style="margin:0;font-size:13px;color:rgba(247,244,239,.7)">21,342 properties placed · 435 clusters</p>
+</div>
+<svg width="116" height="116" viewBox="0 0 120 120" role="img" aria-label="Progress rings: sources live 82 percent, build 56 percent, outreach gates 33 percent">
+<g transform="rotate(-90 60 60)" fill="none" stroke-linecap="round" stroke-width="9">
+<circle cx="60" cy="60" r="52" stroke="rgba(247,244,239,.08)"></circle>
+<circle cx="60" cy="60" r="52" stroke="#2FA8E8" stroke-dasharray="268 327"></circle>
+<circle cx="60" cy="60" r="40" stroke="rgba(247,244,239,.08)"></circle>
+<circle cx="60" cy="60" r="40" stroke="#2BC4B4" stroke-dasharray="141 252"></circle>
+<circle cx="60" cy="60" r="28" stroke="rgba(247,244,239,.08)"></circle>
+<circle cx="60" cy="60" r="28" stroke="#F5B544" stroke-dasharray="58 176"></circle>
+</g>
+</svg>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:12px">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="display:flex;align-items:center;gap:6px;color:rgba(247,244,239,.7)"><span style="width:8px;height:8px;border-radius:50%;background:#2FA8E8"></span>Sources</span><span style="font-weight:600;font-size:15px">9 of 11</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="display:flex;align-items:center;gap:6px;color:rgba(247,244,239,.7)"><span style="width:8px;height:8px;border-radius:50%;background:#2BC4B4"></span>Build</span><span style="font-weight:600;font-size:15px">9 of 16</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="display:flex;align-items:center;gap:6px;color:rgba(247,244,239,.7)"><span style="width:8px;height:8px;border-radius:50%;background:#F5B544"></span>Outreach</span><span style="font-weight:600;font-size:15px">2 of 6 gates</span></div>
+</div>
+</header>
+
+<div style="padding:20px 16px 28px;display:flex;flex-direction:column;gap:16px">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+<a href="leads.html" style="text-decoration:none;border-radius:20px;padding:14px;background:linear-gradient(160deg,#FF7A50,#E5532D);color:#FFFFFF;display:flex;flex-direction:column;gap:6px"><span class="cap" style="color:rgba(255,255,255,.85);font-size:10px">Hot 70+</span><span class="serif" style="font-size:34px;line-height:1">0</span><span style="font-size:11px;opacity:.85">awaiting owners</span></a>
+<a href="leads.html" style="text-decoration:none;border-radius:20px;padding:14px;background:linear-gradient(160deg,#FFC65C,#F2A93B);color:#3D2600;display:flex;flex-direction:column;gap:6px"><span class="cap" style="font-size:10px">Warm 50–69</span><span class="serif" style="font-size:34px;line-height:1">1</span><span style="font-size:11px">care home · 65</span></a>
+<a href="leads.html" style="text-decoration:none;border-radius:20px;padding:14px;background:#FFFFFF;color:#0E1524;display:flex;flex-direction:column;gap:6px;box-shadow:0 8px 24px rgba(14,21,36,.06)"><span class="cap" style="font-size:10px;color:#5C6470">Watch</span><span class="serif" style="font-size:34px;line-height:1">8.3k</span><span style="font-size:11px;color:#5C6470">fit, no signal yet</span></a>
+</div>
+
+<section class="card" aria-label="Pipeline funnel">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p style="margin:0;font-weight:600;font-size:16px">Pipeline</p><span style="font-size:12px;color:#5C6470">log scale</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;font-size:13px">
+<div><div style="display:flex;justify-content:space-between;margin-bottom:5px"><span>EPC records checked</span><span style="font-weight:600">166,615</span></div><div class="bar" style="height:10px;border-radius:5px;width:100%;background:#0E1524"></div></div>
+<div><div style="display:flex;justify-content:space-between;margin-bottom:5px"><span>In buy-box, placed on map</span><span style="font-weight:600">21,342</span></div><div class="bar" style="height:10px;border-radius:5px;width:82%;background:#1F4E8C"></div></div>
+<div><div style="display:flex;justify-content:space-between;margin-bottom:5px"><span>Near bus and shop · scored</span><span style="font-weight:600">8,326</span></div><div class="bar" style="height:10px;border-radius:5px;width:66%;background:#008DD0"></div></div>
+<div><div style="display:flex;justify-content:space-between;margin-bottom:5px"><span>With a warning sign</span><span style="font-weight:600">1</span></div><div class="bar" style="height:10px;border-radius:5px;width:8%;background:#F2A93B"></div></div>
+</div>
+</section>
+
+<section class="card" aria-label="Score distribution">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p style="margin:0;font-weight:600;font-size:16px">Score spread</p><span style="font-size:12px;color:#5C6470">[Sample] shape</span></div>
+<div style="position:relative;margin-top:18px">
+<div style="height:96px;display:flex;align-items:flex-end;gap:3px" role="img" aria-label="Histogram of lead scores from 0 to 100, most leads between 15 and 30">
+<div style="flex:1;height:10px;border-radius:3px 3px 0 0;background:#C9D6E6"></div><div style="flex:1;height:16px;border-radius:3px 3px 0 0;background:#C9D6E6"></div><div style="flex:1;height:34px;border-radius:3px 3px 0 0;background:#9FB8D6"></div><div style="flex:1;height:48px;border-radius:3px 3px 0 0;background:#6F96C4"></div><div style="flex:1;height:92px;border-radius:3px 3px 0 0;background:#1F4E8C"></div><div style="flex:1;height:58px;border-radius:3px 3px 0 0;background:#3E6FAA"></div><div style="flex:1;height:30px;border-radius:3px 3px 0 0;background:#6F96C4"></div><div style="flex:1;height:40px;border-radius:3px 3px 0 0;background:#6F96C4"></div><div style="flex:1;height:20px;border-radius:3px 3px 0 0;background:#9FB8D6"></div><div style="flex:1;height:12px;border-radius:3px 3px 0 0;background:#C9D6E6"></div><div style="flex:1;height:6px;border-radius:3px 3px 0 0;background:#F5C46E"></div><div style="flex:1;height:4px;border-radius:3px 3px 0 0;background:#F5C46E"></div><div style="flex:1;height:3px;border-radius:3px 3px 0 0;background:#F2A93B"></div><div style="flex:1;height:5px;border-radius:3px 3px 0 0;background:#F2A93B"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#FF9A78"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#FF9A78"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#FF7A50"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#FF7A50"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#E5532D"></div><div style="flex:1;height:2px;border-radius:3px 3px 0 0;background:#E5532D"></div>
+</div>
+<div style="position:absolute;left:50%;top:-6px;bottom:0;border-left:1.5px dashed #B5791A"></div>
+<div style="position:absolute;left:70%;top:-6px;bottom:0;border-left:1.5px dashed #C9431F"></div>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:#5C6470;margin-top:6px"><span>0</span><span style="margin-left:40%">warm 50</span><span>hot 70</span><span>100</span></div>
+</section>
+
+<section class="card" aria-label="Needs attention" style="padding-bottom:8px">
+<p style="margin:0 0 4px;font-weight:600;font-size:16px">Needs attention</p>
+<a class="row" href="engine.html" style="border-top:none"><span class="ico" style="background:#FFE9E1;color:#C9431F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg></span><span style="flex:1"><span style="display:block;font-weight:600;font-size:14px">Land Registry approval</span><span style="font-size:12px;color:#5C6470">Unlocks owners for every building · ref 248721</span></span><span style="font-size:12px;font-weight:600;color:#C9431F">Pending</span></a>
+<a class="row" href="approvals.html"><span class="ico" style="background:#E2F0F8;color:#00577F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg></span><span style="flex:1"><span style="display:block;font-weight:600;font-size:14px">Approvals · 2 of 6 gates</span><span style="font-size:12px;color:#5C6470">Outreach locked until sign-offs are in</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A919E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a>
+<a class="row" href="signals.html"><span class="ico" style="background:#FFF2DA;color:#9A6200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"></path><path d="M15 10h4a1 1 0 0 1 1 1v10M8 8h3M8 12h3M8 16h3M3 21h18"></path></svg></span><span style="flex:1"><span style="display:block;font-weight:600;font-size:14px">51 companies in trouble</span><span style="font-size:12px;color:#5C6470">29 receivers · 22 solvent wind-downs</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A919E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a>
+<a class="row" href="signals.html"><span class="ico" style="background:#EEEBFC;color:#5A47C8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg></span><span style="flex:1"><span style="display:block;font-weight:600;font-size:14px">5 probate notices</span><span style="font-size:12px;color:#5C6470">This week · solicitor contact only</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A919E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a>
+<a class="row" href="signals.html"><span class="ico" style="background:#DDF5F2;color:#0E7C73"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"></path></svg></span><span style="flex:1"><span style="display:block;font-weight:600;font-size:14px">18 care homes flagged</span><span style="font-size:12px;color:#5C6470">CQC closures and poor ratings</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A919E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg></a>
+</section>
+
+<a href="lead.html" style="text-decoration:none;color:#F7F4EF;border-radius:24px;padding:20px;background:#0E1524;display:flex;align-items:center;gap:16px">
+<svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Score 65 of 100"><circle cx="32" cy="32" r="27" fill="none" stroke="rgba(247,244,239,.1)" stroke-width="6"></circle><circle cx="32" cy="32" r="27" fill="none" stroke="#F5B544" stroke-width="6" stroke-linecap="round" stroke-dasharray="110 170" transform="rotate(-90 32 32)"></circle><text x="32" y="38" text-anchor="middle" fill="#F7F4EF" font-family="DM Serif Display, serif" font-size="20">65</text></svg>
+<span style="flex:1;display:flex;flex-direction:column;gap:4px"><span class="cap" style="color:#F5B544;font-size:10px">Top lead this week</span><span style="font-weight:600;font-size:16px">[Sample] Riverside Lodge</span><span style="font-size:12px;color:rgba(247,244,239,.7)">Closed care home · owner in liquidation</span></span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+</a>
+</div>
+</div>
+
+<nav class="tabs" aria-label="Main">
+<a class="tab on" href="index.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="tab" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Leads</a>
+<a class="tab" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Map</a>
+<a class="tab" href="signals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg>Signals</a>
+<a class="tab" href="engine.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Engine</a>
+</nav>
+</div>
+</template>
+<div id="root"></div>
+<script src="runtime.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { camp: 'care' }; }
+  renderVals() {
+    const on = 'flex:1;min-height:40px;border:none;border-radius:11px;background:#F7F4EF;color:#0E1524;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer';
+    const off = 'flex:1;min-height:40px;border:none;border-radius:11px;background:transparent;color:#C9D0DC;font-family:inherit;font-size:13px;font-weight:500;cursor:pointer';
+    const care = this.state.camp === 'care';
+    return {
+      careStyle: care ? on : off, bmvStyle: care ? off : on,
+      careSel: care ? 'true' : 'false', bmvSel: care ? 'false' : 'true',
+      pickCare: () => this.setState({ camp: 'care' }),
+      pickBmv: () => this.setState({ camp: 'bmv' })
+    };
+  }
+}
+mountApp(Component);
+</script>
+</body>
+</html>

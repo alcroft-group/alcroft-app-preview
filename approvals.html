@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Alcroft">
+<meta name="theme-color" content="#0E1524">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Approvals · Alcroft Sourcing Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#00679A}a:hover{color:#004E75}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.cap{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.card{background:#FFFFFF;border-radius:24px;padding:20px;box-shadow:0 1px 2px rgba(14,21,36,.04),0 8px 24px rgba(14,21,36,.06)}
+.tabs{display:flex;justify-content:space-around;align-items:flex-start;min-height:64px;padding-top:8px;box-sizing:border-box;background:rgba(255,255,255,.92);border-top:1px solid #E7E2D9}
+.tab{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:60px;min-height:48px;font-size:11px;font-weight:500;color:#6B7384;text-decoration:none}
+.tab svg{width:24px;height:24px}
+.gate{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #EFEBE4}
+.gi{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.who{font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:#F1EEE8;color:#4A5060;white-space:nowrap}
+.step{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:#5C6470;text-align:center}
+.btn{min-height:50px;border-radius:16px;font-family:inherit;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
+</style>
+<style>
+html,body{height:100%;background:#0B1220}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.app{position:relative;width:100%;max-width:430px;height:100vh;height:100dvh;margin:0 auto;box-shadow:0 0 60px rgba(0,0,0,.4)}
+.tabs{height:auto!important;padding-bottom:calc(8px + env(safe-area-inset-bottom))!important}
+.hdr{padding-top:calc(env(safe-area-inset-top) + 18px)!important}
+@media (min-width:600px){.app{height:min(100dvh,900px);margin-top:max(0px,calc((100dvh - 900px)/2));border-radius:40px;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="app" style="display:flex;flex-direction:column;background:#F7F4EF;font-family:'DM Sans',system-ui,sans-serif;color:#0E1524;overflow:hidden">
+<div class="scroll">
+<header class="hdr" style="background:#0E1524;color:#F7F4EF;padding:58px 20px 24px;border-radius:0 0 32px 32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;align-items:center;gap:12px">
+<a href="index.html" aria-label="Back to home" style="width:44px;height:44px;border-radius:14px;background:rgba(247,244,239,.08);color:#F7F4EF;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m15 6-6 6 6 6"></path></svg></a>
+<div><p class="cap" style="color:#8FC9E8">Nothing sends without a yes</p><h1 class="serif" style="margin:4px 0 0;font-size:32px;line-height:1">Approvals</h1></div>
+</div>
+<div style="display:flex;align-items:center;gap:18px">
+<div style="position:relative;width:108px;height:108px;flex-shrink:0">
+<svg width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="2 of 6 outreach gates done">
+<g transform="rotate(-90 54 54)" fill="none" stroke-width="10" stroke-linecap="round">
+<circle cx="54" cy="54" r="44" stroke="rgba(247,244,239,.08)"></circle>
+<circle cx="54" cy="54" r="44" stroke="#2BC4B4" stroke-dasharray="88 277"></circle>
+</g>
+</svg>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><span class="serif" style="font-size:30px;line-height:1">2/6</span><span style="font-size:11px;color:rgba(247,244,239,.65)">gates</span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:13px;color:rgba(247,244,239,.8)">
+<span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5B544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Sending is locked</span>
+<span><b style="color:#F7F4EF;font-size:18px">0</b> drafts waiting</span>
+<span>Approver: <b style="color:#F7F4EF">to agree</b></span>
+</div>
+</div>
+</header>
+
+<div style="padding:20px 16px 28px;display:flex;flex-direction:column;gap:16px">
+<section class="card" aria-label="Before outreach can start" style="padding-bottom:8px">
+<p style="margin:0 0 4px;font-weight:600;font-size:16px">Before outreach starts</p>
+<div class="gate" style="border-top:none"><span class="gi" style="background:#DDF5F2;color:#0E7C73"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span><span style="flex:1;font-size:14px">Every draft checked automatically</span><span class="who" style="background:#DDF5F2;color:#0E6A62">Done</span></div>
+<div class="gate"><span class="gi" style="background:#DDF5F2;color:#0E7C73"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span><span style="flex:1;font-size:14px">Probate: solicitor only, 28+ days</span><span class="who" style="background:#DDF5F2;color:#0E6A62">Done</span></div>
+<div class="gate"><span class="gi" style="background:#FFF2DA;color:#9A6200;font-weight:700">3</span><span style="flex:1;font-size:14px">Data-protection assessment signed</span><span class="who">James · Leigh</span></div>
+<div class="gate"><span class="gi" style="background:#FFF2DA;color:#9A6200;font-weight:700">4</span><span style="flex:1;font-size:14px">Weekly approver and day agreed</span><span class="who">James · Leigh</span></div>
+<div class="gate"><span class="gi" style="background:#FFF2DA;color:#9A6200;font-weight:700">5</span><span style="flex:1;font-size:14px">Probate solicitor letter template</span><span class="who">Leigh</span></div>
+<div class="gate"><span class="gi" style="background:#F1EEE8;color:#5C6470;font-weight:700">6</span><span style="flex:1;font-size:14px">Letter printing and email sending</span><span class="who">Phase 3</span></div>
+</section>
+
+<section class="card" aria-label="How each lead is contacted">
+<p style="margin:0 0 16px;font-weight:600;font-size:16px">Contact sequence</p>
+<div style="position:relative;display:flex">
+<div style="position:absolute;left:12%;right:12%;top:17px;height:2px;background:linear-gradient(90deg,#008DD0,#F2A93B)"></div>
+<div class="step"><span style="position:relative;width:36px;height:36px;border-radius:50%;background:#008DD0;color:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span><b style="color:#0E1524">Approve</b>Leigh or James</div>
+<div class="step"><span style="position:relative;width:36px;height:36px;border-radius:50%;background:#1F4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">D0</span><b style="color:#0E1524">Email or letter</b>by route</div>
+<div class="step"><span style="position:relative;width:36px;height:36px;border-radius:50%;background:#B4882E;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">D5</span><b style="color:#0E1524">Follow-up</b>email</div>
+<div class="step"><span style="position:relative;width:36px;height:36px;border-radius:50%;background:#F2A93B;color:#3D2600;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">D12</span><b style="color:#0E1524">Last nudge</b>then phone</div>
+</div>
+</section>
+
+<section class="card" aria-label="Preview of a draft">
+<div style="display:flex;justify-content:space-between;align-items:center"><p style="margin:0;font-weight:600;font-size:16px">How a draft looks</p><span class="who" style="background:#E2F0F8;color:#00577F">Preview</span></div>
+<div style="margin-top:14px;border-radius:18px;background:#F7F4EF;padding:16px;font-size:13px;line-height:1.55">
+<div style="display:flex;gap:10px;align-items:center;margin-bottom:10px"><span style="width:36px;height:36px;border-radius:12px;background:#0E1524;color:#F7F4EF;display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:15px">A</span><span><b style="display:block;font-size:13px">To: [Liquidator, firm]</b><span style="font-size:12px;color:#5C6470">[Property]: interest from a care provider</span></span></span></div>
+<p style="margin:0">Dear [Name], we act for a care provider looking for buildings with care use near Cambridge, and the former care home at [property] is a strong fit. Could you let us know how and when it will be offered?</p>
+<p style="margin:8px 0 0;font-size:12px;color:#5C6470">Opt-out line included · no distress wording</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px">
+<button class="btn" type="button" disabled style="grid-column:1 / -1;border:none;background:#C9CED8;color:#4A5060;cursor:not-allowed"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Approve and send</button>
+<button class="btn" type="button" style="border:1px solid #DDD7CC;background:#FFFFFF;color:#0E1524;cursor:pointer">Edit</button>
+<button class="btn" type="button" style="border:1px solid #DDD7CC;background:#FFFFFF;color:#0E1524;cursor:pointer">Skip week</button>
+</div>
+</section>
+</div>
+</div>
+
+<nav class="tabs" aria-label="Main">
+<a class="tab" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="tab" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Leads</a>
+<a class="tab" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Map</a>
+<a class="tab" href="signals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg>Signals</a>
+<a class="tab" href="engine.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Engine</a>
+</nav>
+</div>
+</body>
+</html>

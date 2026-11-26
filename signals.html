@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Alcroft">
+<meta name="theme-color" content="#0E1524">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Signals · Alcroft Sourcing Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#00679A}a:hover{color:#004E75}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.cap{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.card{background:#FFFFFF;border-radius:24px;padding:20px;box-shadow:0 1px 2px rgba(14,21,36,.04),0 8px 24px rgba(14,21,36,.06)}
+.tabs{display:flex;justify-content:space-around;align-items:flex-start;min-height:64px;padding-top:8px;box-sizing:border-box;background:rgba(255,255,255,.92);border-top:1px solid #E7E2D9}
+.tab{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:60px;min-height:48px;font-size:11px;font-weight:500;color:#6B7384;text-decoration:none}
+.tab.on{color:#0E1524}
+.tab svg{width:24px;height:24px}
+.lg{display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:8px}
+.sw{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:8px}
+.wk{flex:1;display:flex;flex-direction:column-reverse;gap:2px}
+.wk span{border-radius:2px}
+.co{display:flex;gap:12px;align-items:center;padding:14px 0;border-top:1px solid #EFEBE4}
+.pill{font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px}
+</style>
+<style>
+html,body{height:100%;background:#0B1220}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.app{position:relative;width:100%;max-width:430px;height:100vh;height:100dvh;margin:0 auto;box-shadow:0 0 60px rgba(0,0,0,.4)}
+.tabs{height:auto!important;padding-bottom:calc(8px + env(safe-area-inset-bottom))!important}
+.hdr{padding-top:calc(env(safe-area-inset-top) + 18px)!important}
+@media (min-width:600px){.app{height:min(100dvh,900px);margin-top:max(0px,calc((100dvh - 900px)/2));border-radius:40px;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="app" style="display:flex;flex-direction:column;background:#F7F4EF;font-family:'DM Sans',system-ui,sans-serif;color:#0E1524;overflow:hidden">
+<div class="scroll">
+<header class="hdr" style="background:#0E1524;color:#F7F4EF;padding:58px 20px 24px;border-radius:0 0 32px 32px">
+<p class="cap" style="color:#8FC9E8">Warning signs · Care · Cambridge</p>
+<h1 class="serif" style="margin:6px 0 18px;font-size:36px;line-height:1">Signals</h1>
+<div style="display:flex;align-items:center;gap:18px">
+<div style="position:relative;width:140px;height:140px;flex-shrink:0">
+<svg width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Donut: receivers 29, solvent wind-downs 22, liquidation or administration 18, care homes 18, probate 5">
+<g transform="rotate(-90 70 70)" fill="none" stroke-width="16">
+<circle cx="70" cy="70" r="54" stroke="#FF7A50" stroke-dasharray="104 340"></circle>
+<circle cx="70" cy="70" r="54" stroke="#F5B544" stroke-dasharray="78 340" stroke-dashoffset="-107"></circle>
+<circle cx="70" cy="70" r="54" stroke="#2FA8E8" stroke-dasharray="63.4 340" stroke-dashoffset="-188.1"></circle>
+<circle cx="70" cy="70" r="54" stroke="#2BC4B4" stroke-dasharray="63.4 340" stroke-dashoffset="-254.5"></circle>
+<circle cx="70" cy="70" r="54" stroke="#B79CFF" stroke-dasharray="15.4 340" stroke-dashoffset="-320.9"></circle>
+</g>
+</svg>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><span class="serif" style="font-size:32px;line-height:1">92</span><span style="font-size:11px;color:rgba(247,244,239,.65)">live signals</span></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:9px;color:#F7F4EF">
+<div class="lg"><span><span class="sw" style="background:#FF7A50"></span>Receiver</span><b>29</b></div>
+<div class="lg"><span><span class="sw" style="background:#F5B544"></span>Wind-down</span><b>22</b></div>
+<div class="lg"><span><span class="sw" style="background:#2FA8E8"></span>Liquidation</span><b>18</b></div>
+<div class="lg"><span><span class="sw" style="background:#2BC4B4"></span>Care homes</span><b>18</b></div>
+<div class="lg"><span><span class="sw" style="background:#B79CFF"></span>Probate</span><b>5</b></div>
+</div>
+</div>
+</header>
+
+<div style="padding:20px 16px 28px;display:flex;flex-direction:column;gap:16px">
+<section class="card" aria-label="New signals per week">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p style="margin:0;font-weight:600;font-size:16px">New each week</p><span style="font-size:12px;color:#5C6470">[Sample] 12 weeks</span></div>
+<div style="display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:16px" role="img" aria-label="Stacked weekly bars of new signals by type over 12 weeks">
+<div class="wk"><span style="height:10px;background:#FF7A50"></span><span style="height:6px;background:#F5B544"></span><span style="height:8px;background:#2FA8E8"></span><span style="height:4px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:14px;background:#FF7A50"></span><span style="height:8px;background:#F5B544"></span><span style="height:6px;background:#2FA8E8"></span><span style="height:4px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:8px;background:#FF7A50"></span><span style="height:12px;background:#F5B544"></span><span style="height:10px;background:#2FA8E8"></span><span style="height:6px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:18px;background:#FF7A50"></span><span style="height:10px;background:#F5B544"></span><span style="height:8px;background:#2FA8E8"></span><span style="height:4px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:12px;background:#FF7A50"></span><span style="height:6px;background:#F5B544"></span><span style="height:14px;background:#2FA8E8"></span><span style="height:8px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:16px;background:#FF7A50"></span><span style="height:14px;background:#F5B544"></span><span style="height:10px;background:#2FA8E8"></span><span style="height:6px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:22px;background:#FF7A50"></span><span style="height:10px;background:#F5B544"></span><span style="height:12px;background:#2FA8E8"></span><span style="height:4px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:14px;background:#FF7A50"></span><span style="height:16px;background:#F5B544"></span><span style="height:8px;background:#2FA8E8"></span><span style="height:10px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:20px;background:#FF7A50"></span><span style="height:12px;background:#F5B544"></span><span style="height:16px;background:#2FA8E8"></span><span style="height:6px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:26px;background:#FF7A50"></span><span style="height:14px;background:#F5B544"></span><span style="height:12px;background:#2FA8E8"></span><span style="height:8px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:18px;background:#FF7A50"></span><span style="height:20px;background:#F5B544"></span><span style="height:14px;background:#2FA8E8"></span><span style="height:12px;background:#B79CFF"></span></div>
+<div class="wk"><span style="height:30px;background:#FF7A50"></span><span style="height:18px;background:#F5B544"></span><span style="height:20px;background:#2FA8E8"></span><span style="height:14px;background:#B79CFF"></span></div>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:#5C6470;margin-top:6px"><span>Sep</span><span>Oct</span><span>Nov</span></div>
+</section>
+
+<section class="card" aria-label="Companies in trouble" style="padding-bottom:6px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p style="margin:0;font-weight:600;font-size:16px">Companies</p><span style="font-size:12px;color:#5C6470">51 of 5,431 watched</span></div>
+<div class="co" style="border-top:none;margin-top:6px"><span style="width:40px;height:40px;border-radius:12px;background:#FFE9E1;color:#C9431F;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">GL</span><span style="flex:1;min-width:0"><b style="display:block;font-size:14px">[Sample] Green Lane Properties</b><span style="font-size:12px;color:#5C6470">Receiver on form RM01 · Sep 2026</span></span><span class="pill" style="background:#FFE9E1;color:#A3321A">Receiver</span></div>
+<div class="co"><span style="width:40px;height:40px;border-radius:12px;background:#FFF2DA;color:#9A6200;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">FH</span><span style="flex:1;min-width:0"><b style="display:block;font-size:14px">[Sample] Fen Holdings</b><span style="font-size:12px;color:#5C6470">Members' voluntary liquidation</span></span><span class="pill" style="background:#FFF2DA;color:#7A4E00">Wind-down</span></div>
+<div class="co"><span style="width:40px;height:40px;border-radius:12px;background:#E2F0F8;color:#00577F;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px">OC</span><span style="flex:1;min-width:0"><b style="display:block;font-size:14px">[Sample] Operator Care</b><span style="font-size:12px;color:#5C6470">Liquidator appointed · linked to a care home</span></span><span class="pill" style="background:#E2F0F8;color:#00577F">Liquidation</span></div>
+<div class="co"><span style="width:40px;height:40px;border-radius:12px;background:#EEEBFC;color:#5A47C8;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path></svg></span><span style="flex:1;min-width:0"><b style="display:block;font-size:14px">[Sample] Deceased estate</b><span style="font-size:12px;color:#5C6470">Gazette probate · contact via solicitor, 28+ days</span></span><span class="pill" style="background:#EEEBFC;color:#4B3AB0">Probate</span></div>
+</section>
+</div>
+</div>
+
+<nav class="tabs" aria-label="Main">
+<a class="tab" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="tab" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Leads</a>
+<a class="tab" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Map</a>
+<a class="tab on" href="signals.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg>Signals</a>
+<a class="tab" href="engine.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Engine</a>
+</nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Alcroft">
+<meta name="theme-color" content="#0E1524">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Engine · Alcroft Sourcing Engine</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#00679A}a:hover{color:#004E75}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.serif{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.cap{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.card{background:#FFFFFF;border-radius:24px;padding:20px;box-shadow:0 1px 2px rgba(14,21,36,.04),0 8px 24px rgba(14,21,36,.06)}
+.tabs{display:flex;justify-content:space-around;align-items:flex-start;min-height:64px;padding-top:8px;box-sizing:border-box;background:rgba(255,255,255,.92);border-top:1px solid #E7E2D9}
+.tab{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:60px;min-height:48px;font-size:11px;font-weight:500;color:#6B7384;text-decoration:none}
+.tab.on{color:#0E1524}
+.tab svg{width:24px;height:24px}
+.src{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #EFEBE4}
+.st{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.mk{position:absolute;top:0;bottom:0;width:3px;border-radius:2px}
+</style>
+<style>
+html,body{height:100%;background:#0B1220}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.app{position:relative;width:100%;max-width:430px;height:100vh;height:100dvh;margin:0 auto;box-shadow:0 0 60px rgba(0,0,0,.4)}
+.tabs{height:auto!important;padding-bottom:calc(8px + env(safe-area-inset-bottom))!important}
+.hdr{padding-top:calc(env(safe-area-inset-top) + 18px)!important}
+@media (min-width:600px){.app{height:min(100dvh,900px);margin-top:max(0px,calc((100dvh - 900px)/2));border-radius:40px;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="app" style="display:flex;flex-direction:column;background:#F7F4EF;font-family:'DM Sans',system-ui,sans-serif;color:#0E1524;overflow:hidden">
+<div class="scroll">
+<header class="hdr" style="background:#0E1524;color:#F7F4EF;padding:58px 20px 24px;border-radius:0 0 32px 32px;display:flex;flex-direction:column;gap:18px">
+<div>
+<p class="cap" style="color:#8FC9E8">Data &amp; jobs</p>
+<h1 class="serif" style="margin:6px 0 0;font-size:36px;line-height:1">Engine</h1>
+</div>
+<div style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;background:rgba(43,196,180,.12);border:1px solid rgba(43,196,180,.3)"><span style="width:10px;height:10px;border-radius:50%;background:#2BC4B4;box-shadow:0 0 0 4px rgba(43,196,180,.25)"></span><span style="flex:1;font-size:14px;font-weight:600">All scheduled jobs ran today</span><span style="font-size:12px;color:rgba(247,244,239,.65)">26 Nov</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+<div style="padding:14px 12px;border-radius:18px;background:rgba(247,244,239,.06)">
+<svg width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Database 42 of 500 MB"><circle cx="27" cy="27" r="22" fill="none" stroke="rgba(247,244,239,.1)" stroke-width="6"></circle><circle cx="27" cy="27" r="22" fill="none" stroke="#2FA8E8" stroke-width="6" stroke-linecap="round" stroke-dasharray="11.6 139" transform="rotate(-90 27 27)"></circle></svg>
+<p style="margin:8px 0 0;font-weight:600;font-size:15px">42 MB</p><p style="margin:2px 0 0;font-size:11px;color:rgba(247,244,239,.65)">of 500 free</p></div>
+<div style="padding:14px 12px;border-radius:18px;background:rgba(247,244,239,.06)">
+<svg width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Sources 9 of 11 live"><circle cx="27" cy="27" r="22" fill="none" stroke="rgba(247,244,239,.1)" stroke-width="6"></circle><circle cx="27" cy="27" r="22" fill="none" stroke="#2BC4B4" stroke-width="6" stroke-linecap="round" stroke-dasharray="113 139" transform="rotate(-90 27 27)"></circle></svg>
+<p style="margin:8px 0 0;font-weight:600;font-size:15px">9 / 11</p><p style="margin:2px 0 0;font-size:11px;color:rgba(247,244,239,.65)">sources live</p></div>
+<div style="padding:14px 12px;border-radius:18px;background:rgba(247,244,239,.06)">
+<svg width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="199 tests passing"><circle cx="27" cy="27" r="22" fill="none" stroke="#F5B544" stroke-width="6"></circle><path d="m18 27 6 6 12-12" fill="none" stroke="#F5B544" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<p style="margin:8px 0 0;font-weight:600;font-size:15px">199</p><p style="margin:2px 0 0;font-size:11px;color:rgba(247,244,239,.65)">tests pass · $0</p></div>
+</div>
+</header>
+
+<div style="padding:20px 16px 28px;display:flex;flex-direction:column;gap:16px">
+<section class="card" aria-label="Today's runs">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p style="margin:0;font-weight:600;font-size:16px">Today's runs</p><span style="font-size:12px;color:#5C6470">UK time</span></div>
+<div style="position:relative;height:44px;margin-top:16px;border-radius:12px;background:linear-gradient(90deg,#EEF1F6 0 25%,#F7F4EF 25% 75%,#EEF1F6 75%)" role="img" aria-label="Timeline: Companies House 04:15, Gazette 05:30, scoring 06:15">
+<span class="mk" style="left:17.7%;background:#2FA8E8"></span>
+<span class="mk" style="left:22.9%;background:#B79CFF"></span>
+<span class="mk" style="left:26%;background:#F5B544"></span>
+<span style="position:absolute;left:46%;top:14px;font-size:11px;color:#8A919E">quiet day</span>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:#5C6470;margin-top:6px"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:13px">
+<div style="display:flex;justify-content:space-between"><span><span class="st" style="display:inline-block;background:#2FA8E8;margin-right:8px"></span>04:15 Companies House</span><b>800 firms</b></div>
+<div style="display:flex;justify-content:space-between"><span><span class="st" style="display:inline-block;background:#B79CFF;margin-right:8px"></span>05:30 Gazette (your PC)</span><b>5 probate</b></div>
+<div style="display:flex;justify-content:space-between"><span><span class="st" style="display:inline-block;background:#F5B544;margin-right:8px"></span>06:15 Scoring</span><b>8,326 leads</b></div>
+</div>
+</section>
+
+<section class="card" aria-label="Sources" style="padding-bottom:8px">
+<p style="margin:0 0 4px;font-weight:600;font-size:16px">Sources</p>
+<div class="src" style="border-top:none"><span class="st" style="background:#2BC4B4"></span><span style="flex:1"><b style="display:block;font-size:14px">EPC register</b><span style="font-size:12px;color:#5C6470">166,615 checked · next 3 Dec</span></span><span style="font-size:12px;font-weight:600;color:#0E7C73">Live</span></div>
+<div class="src"><span class="st" style="background:#2BC4B4"></span><span style="flex:1"><b style="display:block;font-size:14px">Companies House</b><span style="font-size:12px;color:#5C6470">5,431 watched · daily</span></span><span style="font-size:12px;font-weight:600;color:#0E7C73">Live</span></div>
+<div class="src"><span class="st" style="background:#2BC4B4"></span><span style="flex:1"><b style="display:block;font-size:14px">CQC care homes</b><span style="font-size:12px;color:#5C6470">18 flagged · next 5 Dec</span></span><span style="font-size:12px;font-weight:600;color:#0E7C73">Live</span></div>
+<div class="src"><span class="st" style="background:#2BC4B4"></span><span style="flex:1"><b style="display:block;font-size:14px">Bus stops and shops</b><span style="font-size:12px;color:#5C6470">21,342 placed · 435 clusters</span></span><span style="font-size:12px;font-weight:600;color:#0E7C73">Done</span></div>
+<div class="src"><span class="st" style="background:#F2A93B"></span><span style="flex:1"><b style="display:block;font-size:14px">Land Registry owners</b><span style="font-size:12px;color:#5C6470">Code ready · ref 248721</span></span><span style="font-size:12px;font-weight:600;color:#9A6200">Approval</span></div>
+<div class="src"><span class="st" style="background:#F2A93B"></span><span style="flex:1"><b style="display:block;font-size:14px">Same-day alerts</b><span style="font-size:12px;color:#5C6470">Built and tested · needs £5 server</span></span><span style="font-size:12px;font-weight:600;color:#9A6200">Server</span></div>
+</section>
+</div>
+</div>
+
+<nav class="tabs" aria-label="Main">
+<a class="tab" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+<a class="tab" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle cx="12" cy="12" r="1"></circle></svg>Leads</a>
+<a class="tab" href="map.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Map</a>
+<a class="tab" href="signals.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg>Signals</a>
+<a class="tab on" href="engine.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"></path></svg>Engine</a>
+</nav>
+</div>
+</body>
+</html>
